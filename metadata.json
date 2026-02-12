@@ -1,0 +1,5 @@
+{
+  "name": "Nexus ML Ops Dashboard",
+  "description": "A high-performance, dark-themed MLOps dashboard for monitoring model metrics, performance, and data drift with integrated AI insights.",
+  "requestFramePermissions": []
+}
