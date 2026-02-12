@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc --noEmit)",
+      "Bash(npx vite build)",
+      "mcp__ide__getDiagnostics",
+      "Bash(dir:*)"
+    ]
+  }
+}
